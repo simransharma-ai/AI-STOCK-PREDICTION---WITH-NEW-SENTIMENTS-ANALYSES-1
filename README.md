@@ -1,9 +1,11 @@
-# AI-STOCK-PREDICTION---WITH-NEWS-SENTIMENTS-ANALYSIS-1
+# AI Stock Prediction System with News Sentiment Analysis
 
-##Project Demo
+## Project Demo
 
 🎥 Video Walkthrough:
 https://www.loom.com/share/209bbdf4ab214fe19685da55635bebbd
+
+---
 
 ## Overview
 
@@ -156,14 +158,52 @@ Generate a concise explanation of market conditions and prediction results.
 
 ---
 
+# Key Learnings
+
+* Machine Learning Model Development
+* Feature Engineering Techniques
+* Financial Data Analysis
+* Sentiment Analysis
+* Recommendation Engine Design
+* Dashboard Development
+* Data Visualization Best Practices
+* Combining Multiple Data Sources for Decision Making
+
+---
+
+# Tradeoffs
+
+### Why Random Forest?
+
+Random Forest was selected because it provides reliable performance, handles non-linear relationships effectively, and offers better explainability compared to complex deep learning models.
+
+### Why Headline-Based Sentiment?
+
+Analyzing full news articles increases processing time and complexity. Headline-based sentiment provides faster insights while maintaining reasonable accuracy.
+
+### Why Streamlit?
+
+Streamlit enables rapid development of interactive dashboards with minimal frontend implementation effort.
+
+---
+
+# Future Improvements
+
+* LSTM-Based Deep Learning Models
+* Technical Indicators (RSI, MACD, EMA)
+* Portfolio Recommendation Engine
+* Real-Time Notifications
+* Multi-Stock Comparison
+* Cloud Deployment
+* AI Financial Assistant
+* Transformer-Based NLP Models
+* Personalized Risk Analysis
+* Real-Time Market Intelligence
+
+---
+
 # Conclusion
 
 This project demonstrates how Machine Learning and Sentiment Analysis can be integrated to build a practical stock decision-support system.
 
 By combining historical stock performance with market sentiment analysis, the solution provides investors with actionable insights through a single intelligent platform, enabling faster and more informed investment decisions.
-
-
-
-
-
-
