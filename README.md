@@ -207,3 +207,20 @@ Streamlit enables rapid development of interactive dashboards with minimal front
 This project demonstrates how Machine Learning and Sentiment Analysis can be integrated to build a practical stock decision-support system.
 
 By combining historical stock performance with market sentiment analysis, the solution provides investors with actionable insights through a single intelligent platform, enabling faster and more informed investment decisions.
+
+---
+
+# Additional Resources
+
+### Project Presentation
+Please refer to the presentation included in this repository for detailed project explanation and design documentation.
+
+### Demo Video
+🎥 Loom Walkthrough:
+https://www.loom.com/share/b8604b06e321462dafdd7f7f0e521509
+
+---
+
+Thank you for reviewing this project.
+
+
