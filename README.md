@@ -1,5 +1,10 @@
 # AI-STOCK-PREDICTION---WITH-NEWS-SENTIMENTS-ANALYSIS-1
 
+##Project Demo
+
+🎥 Video Walkthrough:
+https://www.loom.com/share/209bbdf4ab214fe19685da55635bebbd
+
 ## Overview
 
 This project is an AI-powered stock analysis platform that combines Machine Learning and News Sentiment Analysis to support investment decision-making.
